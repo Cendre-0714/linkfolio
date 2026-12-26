@@ -52,22 +52,6 @@ const CONFIG = {
   ]
 };
 
-const root = document.documentElement;
-const themeBtn = document.getElementById("theme-toggle");
-
-function applyTheme(theme) {
-  root.setAttribute("data-theme", theme);
-  themeBtn.textContent = theme === "dark" ? "☀️" : "🌙";
-  localStorage.setItem("linkfolio-theme", theme);
-}
-
-const savedTheme = localStorage.getItem("linkfolio-theme");
-applyTheme(savedTheme || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
-
-themeBtn.addEventListener("click", () => {
-  const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-  applyTheme(next);
-});
 
 document.getElementById("name").textContent = CONFIG.name;
 document.getElementById("avatar").textContent = CONFIG.avatarText;

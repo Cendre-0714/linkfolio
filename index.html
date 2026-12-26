@@ -8,31 +8,23 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换深浅色模式">🌙</button>
-
-  <main class="container">
+  <main class="wrap">
     <header class="hero">
       <div id="avatar" class="avatar">C</div>
       <h1 id="name">Cendre</h1>
       <p id="bio" class="bio">光遇工具开发 / 数据工程 / 全栈 &amp; AI。不做占位的空壳，做真的能打开的功能。</p>
-      <div id="socials" class="socials"></div>
+      <nav id="socials" class="socials"></nav>
     </header>
-
-    <section class="section">
-      <h2>项目作品</h2>
-      <div id="projects" class="grid"></div>
-    </section>
-
-    <section class="section">
-      <h2>常用链接</h2>
-      <ul id="links" class="links"></ul>
-    </section>
-
-    <footer class="footer">
-      <span>Powered by LinkFolio · 托管于 GitHub Pages</span>
-    </footer>
+    <div class="content">
+      <section>
+        <div id="projects" class="grid"></div>
+      </section>
+      <section>
+        <ul id="links" class="links"></ul>
+      </section>
+      <footer class="footer">Powered by LinkFolio · 托管于 GitHub Pages</footer>
+    </div>
   </main>
-
   <script src="script.js"></script>
 </body>
 </html>
